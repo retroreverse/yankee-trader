@@ -1,0 +1,5 @@
+# Preserve raw CP437 / 8-bit DOS source bytes verbatim
+*.asm -text
+*.ASM -text
+*.bas -text
+*.BAS -text
